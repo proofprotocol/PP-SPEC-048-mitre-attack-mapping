@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-048: Proof of Efficacy Mapping to MITRE ATT__WORK__CK® Enterprise
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 

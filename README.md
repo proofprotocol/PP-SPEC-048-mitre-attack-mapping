@@ -1,7 +1,7 @@
 # PP-SPEC-048: Proof of Efficacy Mapping to MITRE ATT&CK® Enterprise
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-048-MITRE-ATTACK-Enterprise-Mapping.md`](./PP-SPEC-048-MITRE-ATTACK-Enterprise-Mapping.md)
